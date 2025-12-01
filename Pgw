@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Dein Projekt — Landingpage</title>
+  <meta name="description" content="Landingpage für dein neues Geschäftsmodell. Produkt, Vorteile, Preise und Kontakt." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--accent:#0ea5a4;--dark:#0f1724;--muted:#6b7280;--card:#ffffff}
+    *{box-sizing:border-box}
+    body{font-family:Inter,system-ui,Arial,sans-serif;margin:0;background:linear-gradient(180deg,#f8fafc 0%, #eef2f7 100%);color:var(--dark)}
+    .container{max-width:1100px;margin:0 auto;padding:28px}
+    header{display:flex;align-items:center;justify-content:space-between;padding:18px 0}
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo{width:48px;height:48px;background:var(--accent);border-radius:10px;display:flex;align-items:center;justify-content:center;color:white;font-weight:800}
+    nav a{margin-left:18px;color:var(--dark);text-decoration:none;font-weight:600}
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:28px;align-items:center;padding:40px 0}
+    .eyebrow{color:var(--accent);font-weight:700}
+    h1{font-size:34px;margin:8px 0 12px}
+    p.lead{color:var(--muted);line-height:1.5}
+    .cta{display:flex;gap:12px;margin-top:20px}
+    .btn{padding:12px 18px;border-radius:10px;font-weight:700;border:0;cursor:pointer}
+    .btn-primary{background:var(--accent);color:white;box-shadow:0 6px 18px rgba(14,165,164,.18)}
+    .btn-outline{background:transparent;border:2px solid rgba(15,23,36,.06);color:var(--dark)}
+    .card{background:var(--card);border-radius:12px;padding:18px;box-shadow:0 6px 18px rgba(12,18,31,.06)}
+    .features{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:34px 0}
+    .feature{padding:16px;border-radius:10px;background:linear-gradient(180deg,#fff,#fbfdff);min-height:120px}
+    .pricing{display:flex;gap:12px;margin:28px 0}
+    .price{flex:1;padding:18px;border-radius:12px;background:linear-gradient(180deg,#fff,#fbfdff);text-align:center}
+    .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:18px 0}
+    .gallery img{width:100%;height:160px;object-fit:cover;border-radius:8px}
+    footer{padding:26px 0;color:var(--muted);display:flex;justify-content:space-between;align-items:center}
+    form input,form textarea{width:100%;padding:12px;border-radius:8px;border:1px solid #e6e9ef;margin-top:8px}
+    .contact-grid{display:grid;grid-template-columns:1fr 320px;gap:18px}
+    @media (max-width:900px){.hero{grid-template-columns:1fr;}.features{grid-template-columns:repeat(2,1fr)}.contact-grid{grid-template-columns:1fr}}
+    @media (max-width:600px){.features{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">NG</div>
+        <div>
+          <div style="font-weight:800">Neues Geschäftsmodell</div>
+          <div style="font-size:12px;color:var(--muted)">Kurzname / Slogan hier</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#features">Features</a>
+        <a href="#preise">Preise</a>
+        <a href="#kontakt">Kontakt</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div>
+          <div class="eyebrow">Launch-ready • MVP</div>
+          <h1>Dein neues Geschäftsmodell — klar, schnell, bereit zum Start</h1>
+          <p class="lead">Konzipiert für schnelle Markteinführung: Angebotsdarstellung, Preisoptionen, Kundenkontakt und ein sauberes Design, damit du direkt Leads sammelst oder Bestellungen annimmst.</p>
+          <div class="cta">
+            <button class="btn btn-primary" onclick="document.getElementById('kontakt').scrollIntoView({behavior:'smooth'})">Kostenloses Erstgespräch</button>
+            <button class="btn btn-outline" onclick="document.getElementById('features').scrollIntoView({behavior:'smooth'})">Mehr erfahren</button>
+          </div>
+
+          <div id="features" style="margin-top:28px">
+            <h3>Was diese Lösung enthält</h3>
+            <div class="features">
+              <div class="feature card">
+                <strong>Landingpage & SEO</strong>
+                <div style="color:var(--muted);margin-top:8px">Optimiert für Suchmaschinen und schnelle Ladezeiten.</div>
+              </div>
+              <div class="feature card">
+                <strong>Produkte & Preise</strong>
+                <div style="color:var(--muted);margin-top:8px">Modulare Preispläne, klar dargestellt für Kunden.</div>
+              </div>
+              <div class="feature card">
+                <strong>Kontakt & Lead-Form</strong>
+                <div style="color:var(--muted);margin-top:8px">Direkte Anfragen per Formular, E‑Mail-Integration und Call-to-Action.</div>
+              </div>
+            </div>
+          </div>
+
+          <section id="preise">
+            <h3>Preise</h3>
+            <div class="pricing">
+              <div class="price card">
+                <div style="font-weight:800;font-size:22px">Basic</div>
+                <div style="color:var(--muted);margin-top:8px">Landingpage • Kontaktformular</div>
+                <div style="font-size:28px;font-weight:800;margin:12px 0">€0 — €99*</div>
+                <div style="font-size:12px;color:var(--muted)">Ideal zum Testen (einmalig)</div>
+              </div>
+              <div class="price card">
+                <div style="font-weight:800;font-size:22px">Pro</div>
+                <div style="color:var(--muted);margin-top:8px">Mehrere Seiten • SEO • Analytik</div>
+                <div style="font-size:28px;font-weight:800;margin:12px 0">€299*</div>
+                <div style="font-size:12px;color:var(--muted)">Empfohlen für Launch</div>
+              </div>
+            </div>
+            <div style="font-size:12px;color:var(--muted)">*Preisbeispiele — passe sie nach Bedarf an.</div>
+          </section>
+        </div>
+
+        <aside class="card" aria-label="Preview">
+          <div style="font-weight:700;margin-bottom:8px">Vorschau / Quick Stats</div>
+          <div style="display:flex;gap:10px;flex-direction:column">
+            <div style="font-size:12px;color:var(--muted)">Live-Besucher: <strong>0</strong></div>
+            <div style="font-size:12px;color:var(--muted)">Leads letzte 30 Tage: <strong>0</strong></div>
+            <div style="margin-top:10px"><img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=800&auto=format&fit=crop" alt="preview" style="width:100%;border-radius:8px;height:200px;object-fit:cover"></div>
+            <div style="margin-top:12px;color:var(--muted);font-size:13px">Tausche das Bild gegen ein Produktbild oder Konzeptfoto aus.</div>
+          </div>
+        </aside>
+      </section>
+
+      <section>
+        <h3>Galerie / Beispiele</h3>
+        <div class="gallery">
+          <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?q=80&w=800&auto=format&fit=crop" alt="sample1">
+          <img src="https://images.unsplash.com/photo-1523381294911-8d3cead13475?q=80&w=800&auto=format&fit=crop" alt="sample2">
+          <img src="https://images.unsplash.com/photo-1496307042754-b4aa456c4a2d?q=80&w=800&auto=format&fit=crop" alt="sample3">
+        </div>
+      </section>
+
+      <section id="kontakt" style="margin-top:28px">
+        <h3>Kontakt</h3>
+        <div class="contact-grid">
+          <div class="card">
+            <p style="color:var(--muted)">Sende mir eine Nachricht — ich melde mich innerhalb von 24 Stunden.</p>
+            <form id="contactForm" onsubmit="submitForm(event)">
+              <label for="name">Name</label>
+              <input id="name" name="name" placeholder="Dein Name" required>
+              <label for="email">E‑Mail</label>
+              <input id="email" name="email" type="email" placeholder="name@beispiel.de" required>
+              <label for="message">Nachricht</label>
+              <textarea id="message" name="message" rows="5" placeholder="Kurz beschreiben, worum es geht" required></textarea>
+              <div style="margin-top:12px;display:flex;gap:8px">
+                <button class="btn btn-primary" type="submit">Nachricht senden</button>
+                <button class="btn btn-outline" type="button" onclick="window.location='mailto:info@deinedomain.de'">E‑Mail</button>
+              </div>
+            </form>
+            <div id="formResult" style="margin-top:10px;color:var(--accent);display:none">Danke! Nachricht gesendet.</div>
+          </div>
+
+          <aside class="card">
+            <strong>Kurzinfo</strong>
+            <p style="color:var(--muted);margin-top:8px">Standort: Müllheim (Beispiel)<br>Telefon: +49 000 000000<br>E‑Mail: info@deinedomain.de</p>
+            <div style="margin-top:12px">
+              <small style="color:var(--muted)">So geht's weiter:</small>
+              <ol style="color:var(--muted)">
+                <li>Wir prüfen deine Anfrage</li>
+                <li>Kurzes Telefonat / Video</li>
+                <li>Angebot & Launch</li>
+              </ol>
+            </div>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div>© <span id="year"></span> Dein Projekt • Alle Rechte vorbehalten</div>
+      <div style="font-size:13px;color:var(--muted)">Impressum • Datenschutz • AGB</div>
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    function submitForm(e){
+      e.preventDefault();
+      const name = document.getElementById('name').value;
+      const email = document.getElementById('email').value;
+      const message = document.getElementById('message').value;
+      // Simple demo: open user's mail client. Replace with real backend integration later.
+      const subject = encodeURIComponent('Kontaktformular: ' + name);
+      const body = encodeURIComponent(message + '\n\nKontakt: ' + name + ' — ' + email);
+      window.location.href = 'mailto:info@deinedomain.de?subject=' + subject + '&body=' + body;
+      document.getElementById('formResult').style.display = 'block';
+      setTimeout(()=>document.getElementById('formResult').style.display='none',4000);
+      document.getElementById('contactForm').reset();
+    }
+  </script>
+</body>
+</html>
